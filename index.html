@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Valentine 💖</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif; margin-top:100px;">
+
+  <h1 id="text">Loading...</h1>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    const from = params.get("from") || "Someone";
+    const to = params.get("to") || "Someone";
+
+    document.getElementById("text").innerText =
+      from + " loves " + to + " ❤️";
+  </script>
+
+</body>
+
+</html>
